@@ -1,8 +1,8 @@
 {
   "status": "degraded",
-  "cpu": 84,
-  "memory": 70,
-  "uptime_hours": 448,
+  "cpu": 73,
+  "memory": 73,
+  "uptime_hours": 449,
   "incidents": 3,
   "deploys": 1,
   "message": "server feels kinda weird",
