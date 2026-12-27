@@ -1,11 +1,11 @@
 {
-  "status": "degraded",
-  "cpu": 74,
-  "memory": 82,
-  "uptime_hours": 484,
+  "status": "healthy",
+  "cpu": 29,
+  "memory": 53,
+  "uptime_hours": 485,
   "incidents": 3,
   "deploys": 1,
-  "message": "server feels kinda weird",
+  "message": "server is happy",
   "incident_started_at": null,
   "last_mttr_seconds": 42,
   "average_mttr_seconds": 65
