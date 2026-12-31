@@ -68,15 +68,15 @@
   </text>
 
   <text class="text" x="50" y="155">
-    CPU        █░░░░░░░░░  11%
+    CPU        ██░░░░░░░░  29%
   </text>
 
   <text class="text" x="50" y="195">
-    MEMORY     ██░░░░░░░░  22%
+    MEMORY     █████░░░░░  50%
   </text>
 
   <text class="text" x="50" y="235">
-    UPTIME     497h
+    UPTIME     498h
   </text>
 
   <text class="text" x="50" y="275">
@@ -100,7 +100,7 @@
   </text>
 
   <text class="small" x="50" y="405">
-    Last check: 2026-12-31 06:38 UTC
+    Last check: 2026-12-31 15:22 UTC
   </text>
 
 </svg>
