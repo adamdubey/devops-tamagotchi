@@ -1,8 +1,8 @@
 {
   "status": "healthy",
-  "cpu": 29,
-  "memory": 50,
-  "uptime_hours": 498,
+  "cpu": 37,
+  "memory": 55,
+  "uptime_hours": 499,
   "incidents": 3,
   "deploys": 1,
   "message": "server is happy",
