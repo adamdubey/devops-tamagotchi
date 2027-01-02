@@ -3,7 +3,7 @@
 > A tiny virtual production server kept alive entirely by GitHub Actions.
 
 <p align="center">
-  <img src="./assets/dashboard-20270102-004655262045.svg" width="720" alt="DevOps Tamagotchi dashboard">
+  <img src="./assets/dashboard-20270102-074842876048.svg" width="720" alt="DevOps Tamagotchi dashboard">
 </p>
 
 ## 🚨 Incident Response
